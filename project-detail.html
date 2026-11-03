@@ -1352,6 +1352,202 @@
    PROJECT DATA
 ═══════════════════════════════════════════════════ */
       const PROJECTS = {
+        pitwiz: {
+          cat: "enterprise",
+          category: "Enterprise & SaaS",
+          company: "Ørsted",
+          shortTitle: "Pitwiz",
+          title: "Pitwiz — outage management & wind-farm master data",
+          tagline:
+            "An internal Ørsted platform for outage management, event classification and master-data administration across its wind farms. I'm modernizing the frontend: Angular workflows migrated to React and TypeScript, behind 260 automated tests.",
+          cardSay:
+            "my current build at Ørsted — Angular → React + TypeScript, one workflow at a time",
+          motif: "deploy",
+          role: "Senior Software Engineer",
+          duration: "Sep 2026 – Present",
+          live: null,
+          badges: [
+            "React",
+            "TypeScript",
+            "Angular",
+            "Vite",
+            "Playwright",
+            "Web Accessibility",
+          ],
+          metrics: [
+            {
+              label: "Tests",
+              value: "260",
+              sub: "automated, migrated features",
+            },
+            { label: "Browser checks", value: "6", sub: "functional" },
+            { label: "Diagrams", value: "44", sub: "architecture" },
+            { label: "Repositories", value: "33", sub: "mapped" },
+          ],
+          overview:
+            "Pitwiz is an internal Ørsted application for outage management, event classification and master-data administration across its wind farms. My focus is modernizing the frontend and making it easier to use and maintain: migrating Angular workflows to React and TypeScript, building data-management features, raising usability and accessibility, and documenting how the wider application estate fits together.",
+          owned: [
+            "Migrating Angular workflows to React and TypeScript: classification, outages and three master-data views (Sites, Wind Turbine Generators, Site Capacity)",
+            "Data-management features: inline editing, bulk actions, stale-draft recovery, interactive timelines and CSV exports",
+            "Usability and accessibility: reusable loading skeletons, consistent sidebar interactions, keyboard navigation and reduced-motion support",
+            "Architecture documentation and visualization tools: 44 diagrams across 33 repositories",
+          ],
+          lifecycle: [],
+          contribCols: 3,
+          contributions: [
+            {
+              title: "Migration · React + TypeScript",
+              say: "Angular → React, one workflow at a time",
+              items: [
+                "Classification and outages workflows migrated from Angular to React and TypeScript",
+                "Three master-data views: Sites, Wind Turbine Generators and Site Capacity",
+                "Inline editing, bulk actions and stale-draft recovery",
+                "Interactive timelines and CSV exports",
+              ],
+            },
+            {
+              title: "Quality · Accessibility",
+              say: "260 automated tests behind the migrated features",
+              items: [
+                "260 automated tests and six functional browser checks",
+                "Type checking, linting and production-build checks",
+                "Keyboard navigation and reduced-motion support",
+                "Reusable loading skeletons and consistent sidebar interactions",
+              ],
+            },
+            {
+              title: "Architecture · Tooling",
+              say: "44 diagrams across 33 repositories",
+              items: [
+                "Architecture documentation and visualization tools",
+                "44 diagrams showing how 33 repositories are structured and connected",
+                "AI-assisted engineering workflows for analysis, implementation, testing and review",
+                "Work reviewed against defined acceptance criteria",
+              ],
+            },
+          ],
+          arch: {
+            tiers: [
+              {
+                group: "Legacy",
+                nodes: [
+                  {
+                    id: "ng",
+                    label: "Angular frontend",
+                    sub: "legacy",
+                    desc: "The original Pitwiz frontend. Workflows move off it one at a time.",
+                  },
+                ],
+              },
+              {
+                group: "Modern frontend",
+                nodes: [
+                  {
+                    id: "react",
+                    label: "React + TypeScript",
+                    sub: "Vite",
+                    desc: "The new frontend that each migrated workflow lands in.",
+                  },
+                ],
+              },
+              {
+                group: "Migrated workflows",
+                nodes: [
+                  {
+                    id: "cls",
+                    label: "Event Classification",
+                    sub: "workflow",
+                    desc: "Event classification, migrated from Angular to React and TypeScript.",
+                  },
+                  {
+                    id: "out",
+                    label: "Outages",
+                    sub: "workflow",
+                    desc: "Outage management, migrated from Angular to React and TypeScript.",
+                  },
+                  {
+                    id: "md",
+                    label: "Master Data",
+                    sub: "3 views",
+                    desc: "Sites, Wind Turbine Generators and Site Capacity.",
+                  },
+                ],
+              },
+              {
+                group: "Quality gates",
+                nodes: [
+                  {
+                    id: "tests",
+                    label: "Automated tests",
+                    sub: "260",
+                    desc: "260 automated tests behind the migrated features.",
+                  },
+                  {
+                    id: "browser",
+                    label: "Browser checks",
+                    sub: "6 functional",
+                    desc: "Six functional browser checks.",
+                  },
+                  {
+                    id: "checks",
+                    label: "Type · Lint · Build",
+                    sub: "checks",
+                    desc: "Type checking, linting and production-build checks.",
+                  },
+                ],
+              },
+            ],
+            edges: [
+              ["ng", "react"],
+              ["react", "cls"],
+              ["react", "out"],
+              ["react", "md"],
+              ["react", "tests"],
+              ["react", "browser"],
+              ["react", "checks"],
+            ],
+          },
+          tech: [
+            {
+              group: "Frontend",
+              items: [
+                "React.js",
+                "TypeScript",
+                "JavaScript",
+                "HTML/CSS",
+                "Vite",
+              ],
+            },
+            { group: "Legacy Frontend", items: ["Angular"] },
+            {
+              group: "Testing & Quality",
+              items: ["Automated Testing", "Playwright"],
+            },
+            { group: "UX", items: ["Web Accessibility"] },
+            { group: "Tooling", items: ["Git", "GitHub Copilot"] },
+          ],
+          impact: [
+            {
+              metric: "Migration",
+              result:
+                "Classification, outages and 3 master-data views moved from Angular to React + TypeScript",
+            },
+            {
+              metric: "Test coverage",
+              result:
+                "260 automated tests + 6 functional browser checks behind the migrated features",
+            },
+            {
+              metric: "Architecture visibility",
+              result: "44 diagrams mapping 33 repositories",
+            },
+            {
+              metric: "Accessibility",
+              result:
+                "Keyboard navigation and reduced-motion support across migrated views",
+            },
+          ],
+        },
         mira: {
           cat: "enterprise",
           category: "Enterprise & SaaS",
@@ -1363,7 +1559,7 @@
           cardSay: "real-time hospital asset tracking — my favourite build",
           motif: "radar",
           role: "Technical Lead",
-          duration: "Jan – Jun 2025",
+          duration: "Jan 2025 – Jun 2025",
           live: "https://sweya.ai/products/mira",
           badges: [
             ".NET 8",
@@ -1376,12 +1572,20 @@
           ],
           metrics: [
             { label: "Architecture", value: "Clean", sub: "4-layer isolation" },
-            { label: "Latency", value: "<1s", sub: "SignalR push" },
-            { label: "Uptime", value: "99.9%", sub: "rolling deploy" },
+            {
+              label: "Real-time",
+              value: "SignalR",
+              sub: "live asset location",
+            },
+            {
+              label: "Releases",
+              value: "Zero",
+              sub: "downtime · rolling updates",
+            },
             { label: "Tracing", value: "Full", sub: "OTel + Jaeger" },
           ],
           overview:
-            "Hospitals lose 20% of productivity to misplaced equipment. MIRA solves this with live indoor asset tracking — nurses see every device's location on a live map, admins manage RBAC per ward, and ops get full-stack distributed tracing. I designed and delivered the entire solution from architecture to production.",
+            "MIRA solves this with live indoor asset tracking — nurses see every device's location on a live map, admins manage RBAC per ward, and ops get full-stack distributed tracing. I designed and delivered the entire solution from architecture to production.",
           owned: [
             "System architecture from scratch — layering, API contracts, schema, DevOps strategy",
             "Full-stack delivery: .NET 8 Clean Architecture backend + Angular frontend",
@@ -1390,11 +1594,11 @@
           ],
           lifecycle: [
             { step: "Client", detail: "Angular dashboard", latency: "" },
-            { step: "Auth", detail: "Zitadel OIDC + JWT", latency: "~12ms" },
-            { step: "API Gateway", detail: "ASP.NET Core", latency: "~5ms" },
-            { step: "CQRS", detail: "MediatR handler", latency: "~8ms" },
-            { step: "SignalR Hub", detail: "live push", latency: "<50ms" },
-            { step: "PostgreSQL", detail: "EF Core query", latency: "~3ms" },
+            { step: "Auth", detail: "Zitadel OIDC + JWT", latency: "" },
+            { step: "API Gateway", detail: "ASP.NET Core", latency: "" },
+            { step: "CQRS", detail: "MediatR handler", latency: "" },
+            { step: "SignalR Hub", detail: "live push", latency: "" },
+            { step: "PostgreSQL", detail: "EF Core query", latency: "" },
           ],
           contribCols: 3,
           contributions: [
@@ -1608,7 +1812,6 @@
             },
           ],
         },
-
         clappit: {
           cat: "enterprise",
           category: "Enterprise SaaS",
@@ -1619,7 +1822,7 @@
             "A cloud infra platform to manage, deploy and monitor resources through one interface — with ClappBot, an AI chatbot that deploys via natural language. Founding engineer.",
           cardSay: "founding engineer · ClappBot drove +70% engagement",
           motif: "deploy",
-          role: "Founding Engineer",
+          role: "Founding Engineer → Software Engineer",
           duration: "Aug 2022 – Apr 2023",
           live: "https://sweya.ai/products/clappit",
           badges: [
@@ -1652,15 +1855,11 @@
               detail: "Angular 17 / Next.js",
               latency: "",
             },
-            { step: "Auth", detail: "Zitadel OIDC", latency: "~10ms" },
-            { step: "Pipeline API", detail: "DDD .NET Core", latency: "~6ms" },
-            {
-              step: "ClappBot",
-              detail: "Rasa intent parse",
-              latency: "~220ms",
-            },
-            { step: "Kafka", detail: "event stream", latency: "async" },
-            { step: "K8s · ArgoCD", detail: "GitOps deploy", latency: "<30s" },
+            { step: "Auth", detail: "Zitadel OIDC", latency: "" },
+            { step: "Pipeline API", detail: "DDD .NET Core", latency: "" },
+            { step: "ClappBot", detail: "Rasa intent parse", latency: "" },
+            { step: "Kafka", detail: "event stream", latency: "" },
+            { step: "K8s · ArgoCD", detail: "GitOps deploy", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -1860,7 +2059,6 @@
             },
           ],
         },
-
         "gsk-expense": {
           cat: "enterprise",
           category: "Enterprise · Pharma",
@@ -1871,9 +2069,9 @@
             "An enterprise expense-claim platform for GSK — DDD .NET backend, feature-level Casbin RBAC, real-time SignalR notifications, fully auditable for pharma compliance.",
           cardSay: "Casbin RBAC + SignalR for a pharma giant",
           motif: "approve",
-          role: "Sr. Software Engineer → Tech Lead",
+          role: "Senior Software Engineer → Technical Lead",
           duration: "Apr 2023 – Jan 2025",
-          live: "https://sweya.ai/products/regulatory-ai",
+          live: null,
           badges: [
             ".NET",
             "DDD",
@@ -1887,7 +2085,11 @@
           metrics: [
             { label: "Auth Model", value: "Casbin", sub: "feature-level RBAC" },
             { label: "Real-time", value: "SignalR", sub: "instant approval" },
-            { label: "Audit", value: "100%", sub: "immutable trail" },
+            {
+              label: "Audit",
+              value: "Full",
+              sub: "audit trail on all user actions",
+            },
             { label: "Client", value: "GSK", sub: "global pharma" },
           ],
           overview:
@@ -1900,11 +2102,11 @@
           ],
           lifecycle: [
             { step: "Angular 17", detail: "PrimeNG UI", latency: "" },
-            { step: "Zitadel", detail: "OIDC token", latency: "~11ms" },
-            { step: "Casbin", detail: "policy check", latency: "~2ms" },
-            { step: "API", detail: "versioned REST", latency: "~4ms" },
-            { step: "CQRS", detail: "MediatR handler", latency: "~9ms" },
-            { step: "SignalR", detail: "live notify", latency: "<40ms" },
+            { step: "Zitadel", detail: "OIDC token", latency: "" },
+            { step: "Casbin", detail: "policy check", latency: "" },
+            { step: "API", detail: "versioned REST", latency: "" },
+            { step: "CQRS", detail: "MediatR handler", latency: "" },
+            { step: "SignalR", detail: "live notify", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -2104,7 +2306,6 @@
             },
           ],
         },
-
         "gsk-order": {
           cat: "enterprise",
           category: "Enterprise · Pharma",
@@ -2115,9 +2316,9 @@
             "An enterprise order management system orchestrating procurement, fulfilment & approval chains — Kafka-powered event streaming, CQRS, real-time SignalR tracking, Casbin RBAC.",
           cardSay: "Kafka-driven order management, CQRS end-to-end",
           motif: "kafka",
-          role: "Sr. Software Engineer → Tech Lead",
+          role: "Senior Software Engineer → Technical Lead",
           duration: "Apr 2023 – Jan 2025",
-          live: "https://sweya.ai/products/regulatory-ai",
+          live: null,
           badges: [
             ".NET",
             "DDD",
@@ -2144,10 +2345,10 @@
           ],
           lifecycle: [
             { step: "Angular", detail: "NgRx UI state", latency: "" },
-            { step: "Auth", detail: "Zitadel + Casbin", latency: "~13ms" },
-            { step: "Order API", detail: "CQRS command", latency: "~5ms" },
-            { step: "Domain", detail: "aggregate update", latency: "~3ms" },
-            { step: "Kafka", detail: "OrderCreated event", latency: "async" },
+            { step: "Auth", detail: "Zitadel + Casbin", latency: "" },
+            { step: "Order API", detail: "CQRS command", latency: "" },
+            { step: "Domain", detail: "aggregate update", latency: "" },
+            { step: "Kafka", detail: "OrderCreated event", latency: "" },
             {
               step: "K8s · ArgoCD",
               detail: "downstream consumers",
@@ -2328,7 +2529,7 @@
               group: "Frontend",
               items: ["Angular", "NgRx", "RxJS", "TypeScript"],
             },
-            { group: "Real-time", items: ["SignalR", "WebSockets"] },
+            { group: "Real-time", items: ["SignalR"] },
             {
               group: "Auth",
               items: ["Zitadel", "OAuth2/OIDC", "JWT", "Casbin RBAC"],
@@ -2360,53 +2561,52 @@
             },
           ],
         },
-
         verifid: {
           cat: "banking",
           category: "Banking & FinTech",
-          company: "Sweya AI",
+          company: "LEADS Corporation Limited",
           shortTitle: "VerifID",
           title: "VerifID — multi-tenant eKYC for banks",
           tagline:
-            "A white-label digital KYC SaaS platform serving multiple banks — Google Vision AI OCR, document verification, liveness detection, and strict per-bank data isolation on a shared backend.",
+            "A white-label digital KYC SaaS platform serving multiple banks — Google Vision API OCR, document verification, liveness detection, and strict per-bank data isolation on a shared backend.",
           cardSay: "multi-tenant eKYC — one platform, many banks",
           motif: "scan",
-          role: "Senior Software Engineer",
-          duration: "2022–2023",
+          role: "Associate Software Engineer",
+          duration: "Jan 2020 – Oct 2021",
           live: null,
           badges: [
             "Vue.js",
             ".NET",
-            "Google Vision AI",
+            "Google Vision API",
             "OCR",
             "Multi-tenant",
-            "PostgreSQL",
+            "Oracle DB",
           ],
           metrics: [
             { label: "Tenants", value: "Multi", sub: "bank-per-config" },
             { label: "OCR", value: "Vision AI", sub: "Google Cloud" },
-            { label: "Doc Types", value: "NID · PP", sub: "< 60s verify" },
-            { label: "Isolation", value: "RLS", sub: "PostgreSQL" },
+            {
+              label: "Onboarding",
+              value: "< 5 min",
+              sub: "was days in-branch",
+            },
+            { label: "Banks", value: "3", sub: "one multi-tenant platform" },
           ],
           overview:
             "Banks need digital onboarding but building a KYC stack from scratch is expensive. VerifID is a white-label SaaS where each bank gets its own tenant — custom branding, document workflows, approval configuration — all on a shared backend with strict row-level security. I built the OCR pipeline and multi-tenancy layer.",
           owned: [
-            "Multi-tenant architecture with per-bank config and PostgreSQL row-level security",
-            "Google Cloud Vision AI integration for NID and passport document OCR",
+            "Multi-tenant architecture with per-bank configuration",
+            "Google Vision API integration for NID document OCR",
             "Verification state machine: capture → OCR → validate → approve/reject/manual-review",
             "White-label Vue.js frontend with CSS-variable theming per bank",
           ],
           lifecycle: [
             { step: "Vue.js", detail: "bank-branded SPA", latency: "" },
-            { step: "API Gateway", detail: "tenant resolver", latency: "~8ms" },
-            { step: "Auth", detail: "JWT + tenant claim", latency: "~11ms" },
-            { step: "Vision AI", detail: "OCR extraction", latency: "~700ms" },
-            {
-              step: "Verify Engine",
-              detail: "rule evaluation",
-              latency: "~120ms",
-            },
-            { step: "PostgreSQL", detail: "tenant-scoped", latency: "~5ms" },
+            { step: "API Gateway", detail: "tenant resolver", latency: "" },
+            { step: "Auth", detail: "JWT + tenant claim", latency: "" },
+            { step: "Vision AI", detail: "OCR extraction", latency: "" },
+            { step: "Verify Engine", detail: "rule evaluation", latency: "" },
+            { step: "Oracle DB", detail: "tenant-scoped", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -2414,7 +2614,7 @@
               title: "OCR Verification Pipeline",
               say: "Vision AI OCR with per-bank configurable rules",
               items: [
-                "Google Cloud Vision AI for NID & passport field extraction with per-word confidence scores",
+                "Google Vision API for NID field extraction",
                 "Configurable validation rules per bank — required fields, regex formats, confidence thresholds",
                 "Document image pre-processing (contrast, de-skew) before OCR submission",
                 "Fallback-to-manual-review when confidence falls below bank-defined threshold",
@@ -2425,7 +2625,7 @@
               say: "white-label SaaS, one backend many banks",
               items: [
                 "Tenant resolver middleware identifies bank from subdomain or JWT claim",
-                "PostgreSQL row-level security — data never crosses tenant boundaries",
+                "Per-bank tenant configuration on one multi-tenant platform",
                 "White-label Vue.js SPA with CSS custom property theming per bank",
                 "Admin portal for bank operators to review, override decisions, and run compliance reports",
               ],
@@ -2501,8 +2701,8 @@
                 nodes: [
                   {
                     id: "pg",
-                    label: "PostgreSQL",
-                    sub: "tenant-scoped RLS",
+                    label: "Oracle DB",
+                    sub: "Oracle DB · SQL Server",
                     desc: "Row-level security policies ensure each bank's applications are invisible to other tenants' queries.",
                   },
                   {
@@ -2530,12 +2730,9 @@
           tech: [
             { group: "Frontend", items: ["Vue.js", "Vuex"] },
             { group: "Backend", items: [".NET", "ASP.NET Core"] },
-            { group: "AI / Vision", items: ["Google Cloud Vision AI", "OCR"] },
-            { group: "Auth", items: ["JWT", "Multi-tenant claims"] },
-            {
-              group: "Data",
-              items: ["PostgreSQL (RLS)", "Encrypted Blob Storage"],
-            },
+            { group: "AI / Vision", items: ["Google Vision API", "OCR"] },
+            { group: "Auth", items: ["JWT", "Multi-tenant"] },
+            { group: "Data", items: ["Oracle DB", "AWS S3"] },
           ],
           impact: [
             {
@@ -2560,19 +2757,18 @@
             },
           ],
         },
-
         "dhaka-bank": {
           cat: "banking",
           category: "Banking & FinTech",
-          company: "LEADS Corporation · Dhaka Bank",
+          company: "LEADS Corporation Limited · Dhaka Bank PLC",
           shortTitle: "EZYBANK",
           title: "EZYBANK — digital onboarding for Dhaka Bank",
           tagline:
-            "A full eKYC digital account-opening platform for Dhaka Bank — NID OCR, biometric liveness, face matching, RabbitMQ async events, and a core banking adapter writing results to Oracle.",
+            "A full eKYC digital account-opening platform for Dhaka Bank — NID OCR, biometric liveness, face matching, RabbitMQ async events, and a core banking adapter writing results to SQL Server.",
           cardSay: "EZYBANK — biometric onboarding, days to minutes",
           motif: "scan",
-          role: "Software Engineer",
-          duration: "2020–2021",
+          role: "Associate Software Engineer",
+          duration: "Jan 2020 – Oct 2021",
           live: null,
           badges: [
             "Vue.js",
@@ -2580,16 +2776,16 @@
             "OCR",
             "Biometric",
             "RabbitMQ",
-            "Oracle DB",
+            "SQL Server",
           ],
           metrics: [
             { label: "Onboarding", value: "Minutes", sub: "was days" },
             { label: "Biometric", value: "Liveness", sub: "anti-spoof" },
             { label: "Events", value: "RabbitMQ", sub: "async notify" },
-            { label: "Core DB", value: "Oracle", sub: "banking system" },
+            { label: "Core DB", value: "SQL Server", sub: "banking data" },
           ],
           overview:
-            "Opening a bank account at Dhaka Bank took days of branch visits and paperwork. EZYBANK replaced this entirely — applicants complete the full process online: NID capture via OCR, liveness check, face-match against the document, and the verified result flows into the Oracle core banking system via a dedicated adapter. I built the OCR pipeline, biometric integration, and async event bus.",
+            "Opening a bank account at Dhaka Bank took days of branch visits and paperwork. EZYBANK replaced this entirely — applicants complete the full process online: NID capture via OCR, liveness check, face-match against the document, and the verified result flows into the SQL Server core banking system via a dedicated adapter. I built the OCR pipeline, biometric integration, and async event bus.",
           owned: [
             "NID OCR pipeline with field extraction and validation",
             "Biometric liveness detection and face-match against document photo",
@@ -2598,19 +2794,11 @@
           ],
           lifecycle: [
             { step: "Vue.js", detail: "capture wizard", latency: "" },
-            { step: "API Gateway", detail: ".NET Core", latency: "~9ms" },
-            {
-              step: "OCR Service",
-              detail: "NID extraction",
-              latency: "~600ms",
-            },
-            { step: "Biometric", detail: "liveness + face", latency: "~400ms" },
-            { step: "RabbitMQ", detail: "async event", latency: "async" },
-            {
-              step: "Oracle DB",
-              detail: "core banking write",
-              latency: "~15ms",
-            },
+            { step: "API Gateway", detail: ".NET Core", latency: "" },
+            { step: "OCR Service", detail: "NID extraction", latency: "" },
+            { step: "Biometric", detail: "liveness + face", latency: "" },
+            { step: "RabbitMQ", detail: "async event", latency: "" },
+            { step: "SQL Server", detail: "core banking write", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -2626,10 +2814,10 @@
             },
             {
               title: "Integration & Events",
-              say: "RabbitMQ async → Oracle core banking",
+              say: "RabbitMQ async → SQL Server core banking",
               items: [
                 "RabbitMQ event bus for decoupled async notification dispatch",
-                "Oracle adapter translates KYC result to core banking account-open schema",
+                "SQL Server adapter translates KYC result to core banking account-open schema",
                 "Retry logic with idempotency key to prevent duplicate account creation",
                 "Real-time status tracking with polling for applicant UI updates",
               ],
@@ -2695,8 +2883,8 @@
                   {
                     id: "core",
                     label: "Core Banking Adapter",
-                    sub: "Oracle bridge",
-                    desc: "Translates verified KYC payload to Oracle account-open schema with retry on transient failure.",
+                    sub: "SQL Server bridge",
+                    desc: "Translates verified KYC payload to SQL Server account-open schema with retry on transient failure.",
                   },
                 ],
               },
@@ -2711,9 +2899,9 @@
                   },
                   {
                     id: "oracle",
-                    label: "Oracle DB",
+                    label: "SQL Server",
                     sub: "core banking",
-                    desc: "Dhaka Bank's Oracle RDBMS — EZYBANK writes final account records here via the adapter.",
+                    desc: "Dhaka Bank's SQL Server database — EZYBANK writes final account records here via the adapter.",
                   },
                 ],
               },
@@ -2733,17 +2921,14 @@
             ],
           },
           tech: [
-            {
-              group: "Frontend",
-              items: ["Vue.js", "Vuex", "Browser Media API"],
-            },
+            { group: "Frontend", items: ["Vue.js", "Vuex"] },
             { group: "Backend", items: [".NET Core", "ASP.NET Core"] },
             {
               group: "KYC",
-              items: ["OCR", "Face Recognition", "Liveness Detection"],
+              items: ["OCR", "Biometric Matching", "Liveness Detection"],
             },
             { group: "Messaging", items: ["RabbitMQ"] },
-            { group: "Data", items: ["Oracle Database"] },
+            { group: "Data", items: ["SQL Server"] },
             { group: "Auth", items: ["JWT"] },
           ],
           impact: [
@@ -2759,7 +2944,7 @@
             {
               metric: "Integration",
               result:
-                "Seamless bridge to Oracle core banking — no manual re-keying",
+                "Seamless bridge to SQL Server core banking — no manual re-keying",
             },
             {
               metric: "Experience",
@@ -2768,19 +2953,18 @@
             },
           ],
         },
-
         "ipdc-finance": {
           cat: "banking",
           category: "Banking & FinTech",
-          company: "LEADS Corporation · IPDC Finance",
+          company: "LEADS Corporation Limited · IPDC Finance PLC",
           shortTitle: "IPDC eKYC",
           title: "IPDC Finance — intelligent eKYC with NLP",
           tagline:
-            "Digital eKYC for IPDC Finance — NLP-powered OCR field extraction, Google Vision AI, liveness + face-match, Ocelot API gateway, and sub-5-minute digital onboarding.",
+            "Digital eKYC for IPDC Finance — NLP-powered OCR field extraction, Google Vision API, liveness + face-match, Ocelot API gateway, and sub-5-minute digital onboarding.",
           cardSay: "NID OCR + NLP + face-match — under 5 minutes",
           motif: "scan",
-          role: "Software Engineer",
-          duration: "2020–2021",
+          role: "Associate Software Engineer",
+          duration: "Jan 2020 – Oct 2021",
           live: null,
           badges: [
             "Vue.js",
@@ -2789,7 +2973,7 @@
             "Google Vision",
             "NLP",
             "Liveness",
-            "PostgreSQL",
+            "Oracle DB",
           ],
           metrics: [
             { label: "Onboarding", value: "< 5 min", sub: "digital KYC" },
@@ -2798,7 +2982,7 @@
             { label: "Checks", value: "4-layer", sub: "OCR+NLP+live+face" },
           ],
           overview:
-            "IPDC Finance's compliance requirements demanded that extracted data be semantically validated, not just pattern-matched. I built a pipeline layering Google Vision AI OCR with an NLP post-processor to interpret and normalise extracted fields, combined with liveness and face-match — all behind an Ocelot API gateway — for a complete sub-5-minute digital onboarding experience.",
+            "IPDC Finance's compliance requirements demanded that extracted data be semantically validated, not just pattern-matched. I built a pipeline layering Google Vision API OCR with an NLP post-processor to interpret and normalise extracted fields, combined with liveness and face-match — all behind an Ocelot API gateway — for a complete sub-5-minute digital onboarding experience.",
           owned: [
             "Ocelot API gateway — service routing, rate limiting, JWT middleware pipeline",
             "Vision AI OCR + NLP post-processing for semantic field normalisation",
@@ -2807,15 +2991,11 @@
           ],
           lifecycle: [
             { step: "Vue.js", detail: "capture wizard", latency: "" },
-            { step: "Ocelot", detail: "API gateway", latency: "~7ms" },
-            { step: "Vision AI", detail: "OCR extraction", latency: "~650ms" },
-            { step: "NLP Engine", detail: "field parsing", latency: "~200ms" },
-            {
-              step: "Liveness+Face",
-              detail: "verification",
-              latency: "~380ms",
-            },
-            { step: "PostgreSQL", detail: "store result", latency: "~4ms" },
+            { step: "Ocelot", detail: "API gateway", latency: "" },
+            { step: "Vision AI", detail: "OCR extraction", latency: "" },
+            { step: "NLP Engine", detail: "field parsing", latency: "" },
+            { step: "Liveness+Face", detail: "verification", latency: "" },
+            { step: "Oracle DB", detail: "store result", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -2823,7 +3003,7 @@
               title: "OCR + NLP Pipeline",
               say: "semantic extraction — beyond raw pattern matching",
               items: [
-                "Google Vision AI for initial text extraction from NID / passport images",
+                "Google Vision API for initial text extraction from NID images",
                 "NLP post-processing to interpret, normalise, and validate fields semantically",
                 "Named entity recognition for names, dates, and ID numbers with fuzzy matching",
                 "Dual confidence scoring at both OCR and NLP layers — failures trigger manual review",
@@ -2904,7 +3084,7 @@
                 nodes: [
                   {
                     id: "pg",
-                    label: "PostgreSQL",
+                    label: "Oracle DB",
                     sub: "audit + results",
                     desc: "Stores KYC applications, per-step scores, officer decisions, and immutable audit log.",
                   },
@@ -2935,9 +3115,9 @@
             { group: "Backend", items: [".NET", "ASP.NET Core"] },
             {
               group: "AI",
-              items: ["Google Vision AI", "NLP", "Face Recognition"],
+              items: ["Google Vision API", "NLP", "Face Matching"],
             },
-            { group: "Data", items: ["PostgreSQL", "Encrypted Blob Store"] },
+            { group: "Data", items: ["Oracle DB", "AWS S3"] },
           ],
           impact: [
             {
@@ -2960,65 +3140,53 @@
             },
           ],
         },
-
         "southeast-bank": {
           cat: "banking",
           category: "Banking & FinTech",
-          company: "LEADS Corporation · Southeast Bank",
+          company: "LEADS Corporation Limited · Southeast Bank PLC",
           shortTitle: "SEB eKYC",
           title: "Southeast Bank — eKYC on Oracle",
           tagline:
-            "Digital eKYC for Southeast Bank — NID and passport OCR, face matching, and a .NET backend writing verified identity data directly into the existing Oracle core banking system.",
+            "Digital eKYC for Southeast Bank — NID OCR, face matching, and a .NET backend writing verified identity data directly into the existing Oracle core banking system.",
           cardSay: "face-match onboarding writing to Oracle core banking",
           motif: "scan",
-          role: "Software Engineer",
-          duration: "2020–2021",
+          role: "Associate Software Engineer",
+          duration: "Jan 2020 – Oct 2021",
           live: null,
-          badges: [
-            "Vue.js",
-            ".NET",
-            "Oracle DB",
-            "OCR",
-            "Face Match",
-            "PostgreSQL audit",
-          ],
+          badges: ["Vue.js", ".NET", "Oracle DB", "OCR", "Face Match"],
           metrics: [
             { label: "Core DB", value: "Oracle", sub: "banking system" },
             { label: "Identity", value: "Face Match", sub: "doc vs selfie" },
             { label: "Docs", value: "NID + PP", sub: "multi-doc OCR" },
-            { label: "Audit", value: "100%", sub: "immutable trail" },
+            {
+              label: "Onboarding",
+              value: "Minutes",
+              sub: "was multi-day in-branch",
+            },
           ],
           overview:
             "Southeast Bank's core system runs on Oracle. The challenge was building a modern digital KYC layer that slots into existing infrastructure without disrupting live operations. I built the OCR + face-match pipeline and an Oracle adapter that writes verified account data directly into the core banking system, with an independent PostgreSQL audit log for compliance.",
           owned: [
-            "Multi-document OCR pipeline — NID (front & back) and passport",
+            "OCR pipeline for NID documents",
             "Face matching between live selfie and document photo with threshold-based decision",
             "Oracle core banking adapter with idempotency key to prevent duplicate records",
             "Vue.js onboarding frontend with guided capture and real-time status tracking",
           ],
           lifecycle: [
             { step: "Vue.js", detail: "capture UI", latency: "" },
-            { step: "API", detail: ".NET Core", latency: "~8ms" },
-            {
-              step: "OCR Engine",
-              detail: "document extract",
-              latency: "~550ms",
-            },
-            { step: "Face Match", detail: "identity check", latency: "~320ms" },
-            {
-              step: "Oracle Adapter",
-              detail: "record write",
-              latency: "~15ms",
-            },
-            { step: "Oracle DB", detail: "core banking", latency: "~12ms" },
+            { step: "API", detail: ".NET Core", latency: "" },
+            { step: "OCR Engine", detail: "document extract", latency: "" },
+            { step: "Face Match", detail: "identity check", latency: "" },
+            { step: "Oracle Adapter", detail: "record write", latency: "" },
+            { step: "Oracle DB", detail: "core banking", latency: "" },
           ],
           contribCols: 2,
           contributions: [
             {
               title: "OCR & Face Match",
-              say: "multi-doc OCR + face match on Oracle stack",
+              say: "NID OCR + face match on Oracle stack",
               items: [
-                "Multi-document OCR — NID (both sides) and passport with configurable required fields",
+                "NID OCR with configurable required fields",
                 "Image quality validation before OCR — rejects blurred or glare-affected captures",
                 "Face matching: document photo vs selfie with threshold-based pass/fail/manual-review",
                 "Field-level confidence scoring — partial pass triggers selective manual review",
@@ -3030,7 +3198,6 @@
               items: [
                 "Oracle adapter translating KYC result to SEB core banking account-open schema",
                 "Idempotency key prevents duplicate account creation on retry",
-                "Independent PostgreSQL audit log decoupled from Oracle for regulatory access",
                 "Vue.js SPA with doc-type selector, guided capture, and submission status",
               ],
             },
@@ -3044,7 +3211,7 @@
                     id: "app",
                     label: "SEB Web App",
                     sub: "Vue.js",
-                    desc: "Document-type selector, guided NID/passport capture, selfie capture, and submission status.",
+                    desc: "Document-type selector, guided NID capture, selfie capture, and submission status.",
                   },
                   {
                     id: "status",
@@ -3078,7 +3245,7 @@
                     id: "ocr",
                     label: "OCR Engine",
                     sub: "multi-doc",
-                    desc: "Extracts fields from NID (front+back) and passport. Configurable required fields per SEB compliance rules.",
+                    desc: "Extracts fields from NID documents. Configurable required fields per SEB compliance rules.",
                   },
                   {
                     id: "face",
@@ -3099,15 +3266,9 @@
                 nodes: [
                   {
                     id: "oracle",
-                    label: "Oracle Database",
+                    label: "Oracle DB",
                     sub: "core banking",
                     desc: "Southeast Bank Oracle RDBMS — completed KYC records written here for account activation.",
-                  },
-                  {
-                    id: "audit",
-                    label: "Audit Log",
-                    sub: "PostgreSQL",
-                    desc: "Independent append-only audit log — every OCR, face-match, and Oracle write with timestamp and actor.",
                   },
                 ],
               },
@@ -3121,16 +3282,13 @@
               ["ocr", "face"],
               ["face", "oradapt"],
               ["oradapt", "oracle"],
-              ["ocr", "audit"],
-              ["face", "audit"],
-              ["oradapt", "audit"],
             ],
           },
           tech: [
             { group: "Frontend", items: ["Vue.js", "Vuex"] },
             { group: "Backend", items: [".NET", "ASP.NET Core"] },
-            { group: "KYC", items: ["OCR", "Face Recognition"] },
-            { group: "Data", items: ["Oracle Database", "PostgreSQL (audit)"] },
+            { group: "KYC", items: ["OCR", "Biometric Matching"] },
+            { group: "Data", items: ["Oracle DB"] },
             { group: "Auth", items: ["JWT"] },
           ],
           impact: [
@@ -3145,59 +3303,51 @@
                 "Multi-doc OCR with face-match prevents identity fraud at onboarding",
             },
             {
-              metric: "Compliance",
-              result:
-                "Independent PostgreSQL audit log decoupled from Oracle for regulators",
-            },
-            {
               metric: "Experience",
               result: "Full digital account opening without a branch visit",
             },
           ],
         },
-
         apex: {
           cat: "ecommerce",
           category: "E-Commerce",
-          company: "Brain Station 23 · Apex Footwear",
+          company: "Brain Station 23 · Apex Footwear Limited",
           shortTitle: "Apex",
           title: "Apex Footwear — 100k+ weekly visitor storefront",
           tagline:
-            "High-traffic nopCommerce storefront for Bangladesh's largest shoe retailer — Redis distributed caching, AWS EC2 auto-scaling, Facebook Catalog API sync, 100k+ weekly visitors.",
+            "High-traffic nopCommerce storefront for Bangladesh's largest shoe retailer — Redis distributed caching, AWS EC2 auto-scaling, Facebook Shop API sync, 100k+ weekly visitors.",
           cardSay: "100k+ weekly visitors on nopCommerce + Redis cache",
           motif: "cart",
-          role: "Software Engineer",
-          duration: "Brain Station 23",
-          live: "https://apex.com.bd",
+          role: "Associate Software Engineer",
+          duration: "Nov 2021 – Jul 2022",
+          live: "https://www.apex4u.com/",
           badges: [
             "nopCommerce",
             ".NET",
             "Redis",
             "AWS",
-            "Facebook API",
+            "Facebook Shop API",
             "SQL Server",
           ],
           metrics: [
             { label: "Traffic", value: "100k+", sub: "weekly visitors" },
-            { label: "Cache", value: "Redis", sub: "sub-ms reads" },
+            { label: "Cache", value: "Redis", sub: "session & catalog cache" },
             { label: "Scale", value: "AWS", sub: "auto-scaling" },
             { label: "Social", value: "FB API", sub: "catalog sync" },
           ],
           overview:
-            "Apex Footwear is Bangladesh's largest shoe retailer. Their e-commerce site handles over 100k weekly visitors across product catalog, search, cart, and checkout. I built the performance and integration layer: Redis caching to cut DB load on hot catalog reads, AWS auto-scaling for traffic spikes, and Facebook Catalog API sync for dynamic product ads.",
+            "Apex Footwear is Bangladesh's largest shoe retailer. Their e-commerce site handles over 100k weekly visitors across product catalog, search, cart, and checkout. I built the performance and integration layer: Redis caching to cut DB load on hot catalog reads, AWS auto-scaling for traffic spikes, and Facebook Shop API sync for dynamic product ads.",
           owned: [
             "Redis distributed caching for product catalog, search results, and category pages",
             "AWS EC2 auto-scaling group configuration for peak-traffic events",
-            "Facebook Catalog API integration for dynamic product ad synchronisation",
+            "Facebook Shop API integration, opening social commerce as a new sales channel",
             "Custom nopCommerce .NET plugins for business rules, promotions, and ERP sync",
           ],
           lifecycle: [
             { step: "Browser", detail: "static → CDN", latency: "" },
-            { step: "CloudFront", detail: "CDN + WAF", latency: "~8ms" },
-            { step: "AWS ALB", detail: "load balancer", latency: "~3ms" },
-            { step: "nopCommerce", detail: ".NET engine", latency: "~25ms" },
-            { step: "Redis", detail: "L2 cache hit", latency: "< 1ms" },
-            { step: "SQL Server", detail: "cache miss", latency: "~18ms" },
+            { step: "nopCommerce", detail: ".NET engine", latency: "" },
+            { step: "Redis", detail: "L2 cache hit", latency: "" },
+            { step: "SQL Server", detail: "cache miss", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -3207,15 +3357,14 @@
               items: [
                 "Redis distributed cache for product listings, category pages, and search results",
                 "Tag-based cache invalidation on product/price updates — no stale data",
-                "CloudFront CDN for all static assets — images, JS, CSS served from edge",
-                "AWS ALB + EC2 auto-scaling group for peak and seasonal traffic",
+                "AWS Auto Scaling (EC2, RDS, S3) for peak and seasonal traffic",
               ],
             },
             {
               title: "Integrations & Plugins",
-              say: "Facebook Catalog API + custom .NET plugins",
+              say: "Facebook Shop API + custom .NET plugins",
               items: [
-                "Facebook Catalog API — auto-syncs product catalog for dynamic FB & Instagram ads",
+                "Facebook Shop API — social commerce as a new digital sales channel",
                 "Custom nopCommerce plugins for Bangladeshi payment gateways and promotions",
                 "ERP product import pipeline via scheduled background jobs",
                 "SEO optimisations — canonical URLs, structured data, sitemap generation",
@@ -3225,19 +3374,13 @@
           arch: {
             tiers: [
               {
-                group: "Client & CDN",
+                group: "Client",
                 nodes: [
                   {
                     id: "browser",
                     label: "Browser",
                     sub: "shopper",
-                    desc: "End-user browser — static assets from CloudFront edge; dynamic pages from nopCommerce.",
-                  },
-                  {
-                    id: "cf",
-                    label: "CloudFront CDN",
-                    sub: "edge + WAF",
-                    desc: "Caches images, CSS, JS at 100+ edge locations. WAF blocks malicious traffic before it hits origin.",
+                    desc: "End-user browser — storefront pages served by nopCommerce.",
                   },
                 ],
               },
@@ -3245,16 +3388,10 @@
                 group: "AWS Infrastructure",
                 nodes: [
                   {
-                    id: "alb",
-                    label: "AWS ALB",
-                    sub: "load balancer",
-                    desc: "Application Load Balancer distributes traffic across the auto-scaling EC2 fleet.",
-                  },
-                  {
                     id: "ec2",
-                    label: "EC2 Auto-scaling",
-                    sub: "nopCommerce fleet",
-                    desc: "Auto-scaling group — scales out on CPU > 70% or request-queue depth. Handles seasonal spikes.",
+                    label: "AWS Auto Scaling",
+                    sub: "EC2 · RDS · S3",
+                    desc: "AWS Auto Scaling (EC2, RDS, S3) absorbs traffic surges during promotional events.",
                   },
                 ],
               },
@@ -3286,7 +3423,7 @@
                   },
                   {
                     id: "fb",
-                    label: "Facebook Catalog API",
+                    label: "Facebook Shop API",
                     sub: "ad sync",
                     desc: "Syncs product catalog to Facebook Business Manager for dynamic product ads and Instagram shopping.",
                   },
@@ -3305,9 +3442,7 @@
               },
             ],
             edges: [
-              ["browser", "cf"],
-              ["cf", "alb"],
-              ["alb", "ec2"],
+              ["browser", "ec2"],
               ["ec2", "nc"],
               ["nc", "plugin"],
               ["nc", "redis"],
@@ -3319,11 +3454,11 @@
           tech: [
             {
               group: "Platform",
-              items: ["nopCommerce", ".NET", "ASP.NET MVC"],
+              items: ["nopCommerce", ".NET", "ASP.NET Core"],
             },
             { group: "Cache", items: ["Redis"] },
-            { group: "Cloud", items: ["AWS EC2", "AWS ALB", "CloudFront CDN"] },
-            { group: "External APIs", items: ["Facebook Catalog API"] },
+            { group: "Cloud", items: ["AWS EC2"] },
+            { group: "External APIs", items: ["Facebook Shop API"] },
             { group: "Data", items: ["SQL Server"] },
           ],
           impact: [
@@ -3340,36 +3475,35 @@
             {
               metric: "Reach",
               result:
-                "Facebook Catalog API enabled dynamic ads across FB & Instagram",
+                "Facebook Shop API opened social commerce as a new digital sales channel",
             },
             {
               metric: "Reliability",
               result:
-                "Auto-scaling handled seasonal spikes without page degradation",
+                "AWS Auto Scaling handled seasonal spikes without page degradation",
             },
           ],
         },
-
         shwapno: {
           cat: "ecommerce",
           category: "E-Commerce",
-          company: "Brain Station 23 · ACI Logistics",
+          company: "Brain Station 23 · ACI Logistics Ltd. (Shwapno)",
           shortTitle: "Shwapno",
           title: "Shwapno — grocery e-commerce at scale",
           tagline:
             "High-availability grocery e-commerce for Shwapno (Bangladesh's largest superchain) — nopCommerce, AWS auto-scaling, Redis real-time stock availability, 10k+ concurrent users.",
           cardSay: "grocery e-commerce at scale — 10k+ concurrent users",
           motif: "cart",
-          role: "Software Engineer",
-          duration: "Brain Station 23",
-          live: "https://www.shwapno.com",
+          role: "Associate Software Engineer",
+          duration: "Nov 2021 – Jul 2022",
+          live: "https://www.shwapno.com/",
           badges: [
             "nopCommerce",
             ".NET",
             "AWS",
             "Redis",
             "SQL Server",
-            "Auto-scaling",
+            "Auto Scaling",
           ],
           metrics: [
             { label: "Concurrency", value: "10k+", sub: "simultaneous users" },
@@ -3387,11 +3521,9 @@
           ],
           lifecycle: [
             { step: "Browser", detail: "grocery shopper", latency: "" },
-            { step: "CloudFront", detail: "static assets", latency: "~6ms" },
-            { step: "AWS ALB", detail: "load balance", latency: "~3ms" },
-            { step: "nopCommerce", detail: "catalog + cart", latency: "~30ms" },
-            { step: "Redis", detail: "stock cache", latency: "< 2ms" },
-            { step: "SQL Server", detail: "inventory DB", latency: "~20ms" },
+            { step: "nopCommerce", detail: "catalog + cart", latency: "" },
+            { step: "Redis", detail: "stock cache", latency: "" },
+            { step: "SQL Server", detail: "inventory DB", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -3401,7 +3533,6 @@
               items: [
                 "AWS EC2 auto-scaling group — scales out on CPU/request-rate CloudWatch alarms",
                 "Redis distributed cache for real-time stock availability with cache-aside pattern",
-                "CloudFront CDN for static assets and category page fragment caching",
                 "SQL Server index tuning — covering indexes on inventory hot-path read queries",
               ],
             },
@@ -3425,13 +3556,7 @@
                     id: "browser",
                     label: "Browser",
                     sub: "grocery shopper",
-                    desc: "Static assets served from CloudFront; dynamic catalog pages from nopCommerce.",
-                  },
-                  {
-                    id: "cf",
-                    label: "CloudFront CDN",
-                    sub: "edge cache",
-                    desc: "Caches category pages, product images, and JS/CSS bundles at edge to reduce origin load.",
+                    desc: "Shopper browser — catalog pages served by nopCommerce.",
                   },
                 ],
               },
@@ -3439,16 +3564,10 @@
                 group: "AWS Infrastructure",
                 nodes: [
                   {
-                    id: "alb",
-                    label: "AWS ALB",
-                    sub: "load balancer",
-                    desc: "Application Load Balancer with sticky sessions for cart state. Triggers auto-scaling alarms.",
-                  },
-                  {
                     id: "ec2",
-                    label: "EC2 Auto-scaling",
-                    sub: "nopCommerce fleet",
-                    desc: "Auto-scaling group — scales out when CPU > 70% or request queue exceeds threshold.",
+                    label: "AWS Auto Scaling",
+                    sub: "EC2 · RDS · S3",
+                    desc: "AWS Auto Scaling (EC2, RDS, S3) absorbs traffic surges during promotional events.",
                   },
                 ],
               },
@@ -3488,9 +3607,7 @@
               },
             ],
             edges: [
-              ["browser", "cf"],
-              ["cf", "alb"],
-              ["alb", "ec2"],
+              ["browser", "ec2"],
               ["ec2", "nc"],
               ["nc", "plugin"],
               ["nc", "redis"],
@@ -3501,10 +3618,10 @@
           tech: [
             {
               group: "Platform",
-              items: ["nopCommerce", ".NET", "ASP.NET MVC"],
+              items: ["nopCommerce", ".NET", "ASP.NET Core"],
             },
             { group: "Cache", items: ["Redis"] },
-            { group: "Cloud", items: ["AWS EC2", "AWS ALB", "CloudFront"] },
+            { group: "Cloud", items: ["AWS EC2"] },
             { group: "Data", items: ["SQL Server"] },
           ],
           impact: [
@@ -3530,20 +3647,19 @@
             },
           ],
         },
-
         sailor: {
           cat: "ecommerce",
           category: "E-Commerce",
-          company: "Brain Station 23 · Sailor",
+          company: "Brain Station 23 · Sailor Clothing",
           shortTitle: "Sailor",
           title: "Sailor — fashion retail with Knawat dropship",
           tagline:
             "Fashion e-commerce on nopCommerce — Knawat API integration for full dropship product sourcing and order routing, Angular-powered rich UI components, and AWS hosting.",
           cardSay: "fashion retail · Knawat dropship API + Angular UI",
           motif: "cart",
-          role: "Software Engineer",
-          duration: "Brain Station 23",
-          live: null,
+          role: "Associate Software Engineer",
+          duration: "Nov 2021 – Jul 2022",
+          live: "https://www.sailor.clothing/",
           badges: [
             "nopCommerce",
             ".NET",
@@ -3564,23 +3680,14 @@
             "Knawat API integration plugin — catalog sync and automated order propagation",
             "Angular UI components (product quick-view, wishlist, size-picker) embedded in Razor views",
             "Webhook handler for Knawat shipping/tracking events updating order status",
-            "AWS EC2 + CloudFront hosting and deployment pipeline",
+            "AWS EC2 hosting and deployment pipeline",
           ],
           lifecycle: [
             { step: "Browser", detail: "Angular UI", latency: "" },
-            { step: "CloudFront", detail: "CDN edge", latency: "~7ms" },
-            { step: "nopCommerce", detail: ".NET engine", latency: "~22ms" },
-            {
-              step: "Knawat Plugin",
-              detail: "catalog + orders",
-              latency: "~400ms",
-            },
-            {
-              step: "Knawat API",
-              detail: "dropship source",
-              latency: "external",
-            },
-            { step: "SQL Server", detail: "local catalog", latency: "~15ms" },
+            { step: "nopCommerce", detail: ".NET engine", latency: "" },
+            { step: "Knawat Plugin", detail: "catalog + orders", latency: "" },
+            { step: "Knawat API", detail: "dropship source", latency: "" },
+            { step: "SQL Server", detail: "local catalog", latency: "" },
           ],
           contribCols: 2,
           contributions: [
@@ -3600,7 +3707,7 @@
               items: [
                 "Angular micro-apps bootstrapped inside nopCommerce Razor pages for rich UI",
                 "Product quick-view modal, size-picker, and wishlist built as Angular components",
-                "AWS EC2 + CloudFront CDN setup with deployment scripts",
+                "AWS EC2 setup with deployment scripts",
                 "Custom responsive nopCommerce theme for mobile fashion shoppers",
               ],
             },
@@ -3628,16 +3735,10 @@
                 group: "Edge & Hosting",
                 nodes: [
                   {
-                    id: "cf",
-                    label: "CloudFront CDN",
-                    sub: "static assets",
-                    desc: "Serves Angular bundles, product images, and CSS from edge. Cache invalidation on product updates.",
-                  },
-                  {
                     id: "ec2",
-                    label: "AWS EC2",
-                    sub: "app hosting",
-                    desc: "EC2 instance running the nopCommerce .NET application with IIS.",
+                    label: "AWS Auto Scaling",
+                    sub: "EC2 · RDS · S3",
+                    desc: "AWS Auto Scaling (EC2, RDS, S3) absorbs traffic surges during promotional events.",
                   },
                 ],
               },
@@ -3677,9 +3778,9 @@
               },
             ],
             edges: [
+              ["ang", "ang"],
               ["ang", "nc"],
               ["razor", "nc"],
-              ["cf", "ang"],
               ["ec2", "nc"],
               ["nc", "kplugin"],
               ["kplugin", "kapi"],
@@ -3689,12 +3790,9 @@
           },
           tech: [
             { group: "Frontend", items: ["Angular", "TypeScript"] },
-            {
-              group: "Platform",
-              items: ["nopCommerce", ".NET", "Razor Pages"],
-            },
+            { group: "Platform", items: ["nopCommerce", ".NET", "Razor"] },
             { group: "Integration", items: ["Knawat API"] },
-            { group: "Cloud", items: ["AWS EC2", "CloudFront CDN"] },
+            { group: "Cloud", items: ["AWS EC2"] },
             { group: "Data", items: ["SQL Server"] },
           ],
           impact: [
@@ -3720,7 +3818,6 @@
             },
           ],
         },
-
         "cv-research": {
           cat: "academic",
           category: "Academic & Research",
@@ -3731,19 +3828,19 @@
             '"Dynamic Recovering of Body Configurations by Combining Segmentation and Recognition" — undergraduate CS research combining pixel-wise body-part segmentation with per-part configuration classification.',
           cardSay: "where it all started — human pose estimation research",
           motif: "pose",
-          role: "Researcher · Student",
-          duration: "AIUB · 2019–2020",
+          role: "Computer Vision Research Group",
+          duration: "2019 – 2020",
           live: null,
           badges: [
             "Computer Vision",
-            "Body Segmentation",
+            "Image Segmentation",
             "Pose Estimation",
             "Python",
             "OpenCV",
-            "Deep Learning",
+            "CNN-based recognition",
           ],
           metrics: [
-            { label: "Type", value: "Research", sub: "academic paper" },
+            { label: "Type", value: "Research", sub: "authored at AIUB" },
             { label: "Domain", value: "CV", sub: "computer vision" },
             { label: "Method", value: "Seg+Rec", sub: "combined approach" },
             { label: "GPA", value: "3.58", sub: "/ 4.0" },
@@ -3761,23 +3858,11 @@
             {
               step: "Pre-processing",
               detail: "resize · normalize",
-              latency: "~5ms",
+              latency: "",
             },
-            {
-              step: "Segmentation",
-              detail: "body part masks",
-              latency: "~80ms",
-            },
-            {
-              step: "Configuration",
-              detail: "per-part classify",
-              latency: "~60ms",
-            },
-            {
-              step: "Pose Assembly",
-              detail: "skeleton build",
-              latency: "~15ms",
-            },
+            { step: "Segmentation", detail: "body part masks", latency: "" },
+            { step: "Configuration", detail: "per-part classify", latency: "" },
+            { step: "Pose Assembly", detail: "skeleton build", latency: "" },
             { step: "Visualizer", detail: "annotated output", latency: "" },
           ],
           contribCols: 2,
@@ -3827,9 +3912,9 @@
                 nodes: [
                   {
                     id: "seg",
-                    label: "Body Segmentation",
+                    label: "Image Segmentation",
                     sub: "pixel-wise",
-                    desc: "Semantic segmentation model classifying each pixel as head, torso, left/right arm, legs, or background.",
+                    desc: "Image segmentation classifying each pixel as head, torso, left/right arm, legs, or background.",
                   },
                   {
                     id: "region",
@@ -3889,12 +3974,9 @@
             { group: "Vision", items: ["OpenCV", "Computer Vision"] },
             {
               group: "ML",
-              items: ["Deep Learning", "CNN", "Semantic Segmentation"],
+              items: ["CNN-based recognition", "CNN", "Image Segmentation"],
             },
-            {
-              group: "Research",
-              items: ["Dataset Annotation", "Augmentation", "Benchmarking"],
-            },
+            { group: "Research", items: [] },
           ],
           impact: [
             {
@@ -3917,7 +3999,6 @@
             },
           ],
         },
-
         "data-mining": {
           cat: "academic",
           category: "Academic & Research",
@@ -3928,8 +4009,8 @@
             "Two undergraduate ML projects: Heart Disease Finder (supervised Decision Tree classification) and Dietary Pattern Clustering (unsupervised K-Means) — covering both supervised and unsupervised learning.",
           cardSay: "supervised + unsupervised ML from my CS degree at AIUB",
           motif: "cluster",
-          role: "Student Researcher",
-          duration: "AIUB · 2019–2020",
+          role: "Data Mining & Machine Learning Projects",
+          duration: "2019 – 2020",
           live: null,
           badges: [
             "Machine Learning",
@@ -4050,7 +4131,7 @@
                     id: "viz",
                     label: "Visualisation",
                     sub: "plots · clusters",
-                    desc: "Decision boundary plots for DT; 2D PCA projection with cluster centroids for dietary groups.",
+                    desc: "Decision boundary plots for DT; cluster centroids for dietary groups.",
                   },
                   {
                     id: "rep",
@@ -4078,10 +4159,7 @@
             { group: "ML Library", items: ["Scikit-learn"] },
             { group: "Data", items: ["pandas", "NumPy"] },
             { group: "Visualisation", items: ["Matplotlib", "Seaborn"] },
-            {
-              group: "Methods",
-              items: ["Decision Tree", "K-Means", "Cross-validation", "PCA"],
-            },
+            { group: "Methods", items: ["Decision Tree", "K-Means"] },
           ],
           impact: [
             {
@@ -4176,6 +4254,8 @@
         .join("");
 
       // Lifecycle
+      if (!proj.lifecycle.length)
+        document.getElementById("lifecycle").style.display = "none";
       document.getElementById("lifecycle-steps").innerHTML = proj.lifecycle
         .map(
           (s, i, arr) => `
